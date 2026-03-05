@@ -1,0 +1,40 @@
+==============================================================
+java -cp ./bin:lib/stdlib.jar:lib/algs4.jar Khoe noGUI tests/mh/in/not_found1.in 1
+Runtime error during execution:
+Oopsie! Didn't consume type: OPEN_CURLY
+Oopsie! Didn't consume type: OPEN_ANGLE
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+	at Parser.current(Parser.java:123)
+	at Parser.parseDictWord(Parser.java:302)
+	at Parser.parseWordEntry(Parser.java:254)
+	at Parser.parseWordEntries(Parser.java:205)
+	at Parser.parseEntry(Parser.java:169)
+	at Parser.parse(Parser.java:160)
+	at Khoe.main(Khoe.java:31)
+Mark: 0==============================================================
+java -cp ./bin:lib/stdlib.jar:lib/algs4.jar Khoe noGUI tests/mh/in/division1.in 1
+Runtime error during execution:
+Oopsie! Didn't consume type: OPEN_CURLY
+Oopsie! Didn't consume type: OPEN_ANGLE
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+	at Parser.current(Parser.java:123)
+	at Parser.parseDictWord(Parser.java:302)
+	at Parser.parseWordEntry(Parser.java:254)
+	at Parser.parseWordEntries(Parser.java:205)
+	at Parser.parseEntry(Parser.java:169)
+	at Parser.parse(Parser.java:160)
+	at Khoe.main(Khoe.java:31)
+Mark: 0==============================================================
+java -cp ./bin:lib/stdlib.jar:lib/algs4.jar Khoe noGUI tests/mh/in/basic1.in 1
+Runtime error during execution:
+Oopsie! Didn't consume type: OPEN_CURLY
+Oopsie! Didn't consume type: OPEN_ANGLE
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+	at Parser.current(Parser.java:123)
+	at Parser.parseDictWord(Parser.java:302)
+	at Parser.parseWordEntry(Parser.java:254)
+	at Parser.parseWordEntries(Parser.java:205)
+	at Parser.parseEntry(Parser.java:169)
+	at Parser.parse(Parser.java:160)
+	at Khoe.main(Khoe.java:31)
+Mark: 0Final Mark: 0.0

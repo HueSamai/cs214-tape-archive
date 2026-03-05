@@ -1,0 +1,19 @@
+dialect         =
+POS             =
+
+word            = letter* "(" letter+ ")" word?
+word_entry      = word? "<" word ">" word? (" [" dialect "]")? 
+
+
+word_entries    = "{" (word_entry (";" word_entry)* "}"
+
+definition      =
+
+lang_origin     = "(<" language+ ")"
+
+pronunc         = 
+
+entry           =  (word_entries POS definition lang_origin pronunc) |
+                   (word_entries POS (number definition)+ lang_origin pronunc)
+
+entries         = entry*
